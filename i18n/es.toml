@@ -1,0 +1,38 @@
+[read_more]
+other = "Leer más"
+
+[published_on]
+other = "Publicado el"
+
+[written_by]
+other = "Por"
+
+[tags]
+other = "Etiquetas"
+
+[tldr]
+other = "Resumen rápido"
+
+[faq_title]
+other = "Preguntas frecuentes"
+
+[also_in]
+other = "También disponible en"
+
+[back_to_blog]
+other = "Volver al blog"
+
+[all_posts]
+other = "Todos los artículos"
+
+[subscribe_cta]
+other = "¿Quieres llevar esto a tu equipo? Conoce AI Leverest Academy"
+
+[footer_rights]
+other = "Todos los derechos reservados."
+
+[page]
+other = "Página"
+
+[of]
+other = "de"

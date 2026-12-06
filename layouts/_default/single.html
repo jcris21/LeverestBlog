@@ -1,0 +1,48 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-header">
+    <h1>{{ .Title }}</h1>
+    <p class="post-meta">
+      {{ i18n "published_on" }} {{ .Date.Format "2 January 2006" }}
+      · {{ i18n "written_by" }} {{ site.Params.author }}
+      {{ if .Params.readingTime }} · {{ .Params.readingTime }}{{ end }}
+    </p>
+    {{ if .IsTranslated }}
+    <p class="lang-note">
+      {{ i18n "also_in" }}:
+      {{ range .Translations }}<a href="{{ .Permalink }}">{{ .Language.LanguageName }}</a>{{ end }}
+    </p>
+    {{ end }}
+  </header>
+
+  {{ with .Params.summary }}
+  <div class="tldr-box">
+    <strong>{{ i18n "tldr" }}:</strong> {{ . }}
+  </div>
+  {{ end }}
+
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+
+  {{ if .Params.faq }}
+  <section class="faq">
+    <h2>{{ i18n "faq_title" }}</h2>
+    {{ range .Params.faq }}
+    <div class="faq-item">
+      <h3>{{ .question }}</h3>
+      <p>{{ .answer }}</p>
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ with .Params.tags }}
+  <p class="tags">{{ i18n "tags" }}:
+    {{ range . }}<a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">#{{ . }}</a> {{ end }}
+  </p>
+  {{ end }}
+
+  <p><a href="{{ "/" | relLangURL }}">&larr; {{ i18n "back_to_blog" }}</a></p>
+</article>
+{{ end }}

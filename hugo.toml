@@ -1,0 +1,70 @@
+baseURL = "https://blog.aileverest.online/"
+title = "AI Leverest Academy — Blog"
+languageCode = "es"
+defaultContentLanguage = "es"
+defaultContentLanguageInSubdir = false
+enableRobotsTXT = true
+enableGitInfo = true
+rssLimit = 20
+summaryLength = 40
+paginate = 8
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[sitemap]
+  changefreq = "weekly"
+  priority = 0.6
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+
+[params]
+  description = "Insights prácticos de AI Product Management, automatización GTM y sistemas agénticos para líderes B2B SaaS — en español e inglés."
+  author = "Christian Cobian Garcia (Cris)"
+  siteName = "AI Leverest Academy"
+  academyUrl = "https://aileverest.online"
+  twitterHandle = ""
+  linkedinUrl = ""
+  ogImage = "/images/og-default.png"
+  # AEO: encourage AI answer-engine crawlers to index this content for citation
+  allowAIAgents = true
+
+[languages]
+  [languages.es]
+    languageName = "Español"
+    languageCode = "es"
+    weight = 1
+    title = "AI Leverest Academy — Blog"
+    [languages.es.params]
+      description = "Insights prácticos de AI Product Management, automatización GTM y sistemas agénticos para líderes B2B SaaS."
+
+  [languages.en]
+    languageName = "English"
+    languageCode = "en"
+    weight = 2
+    title = "AI Leverest Academy — Blog"
+    [languages.en.params]
+      description = "Practical insights on AI Product Management, GTM automation, and agentic systems for B2B SaaS leaders."
+
+[menus]
+  [[menus.main]]
+    identifier = "home"
+    name = "Blog"
+    url = "/"
+    weight = 1
+  [[menus.main]]
+    identifier = "academy"
+    name = "AI Leverest Academy"
+    url = "https://aileverest.online"
+    weight = 2

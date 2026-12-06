@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.Language.Lang }}">
+<head>
+  <meta charset="utf-8">
+  <title>404 · {{ site.Title }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="{{ "css/style.css" | absURL }}">
+</head>
+<body>
+  <main class="wrap">
+    <h1>404</h1>
+    <p>{{ if eq .Site.Language.Lang "es" }}Esta página no existe.{{ else }}This page doesn't exist.{{ end }}</p>
+    <p><a href="/">{{ if eq .Site.Language.Lang "es" }}Volver al inicio{{ else }}Back home{{ end }}</a></p>
+  </main>
+</body>
+</html>

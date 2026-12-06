@@ -1,0 +1,38 @@
+[read_more]
+other = "Read more"
+
+[published_on]
+other = "Published on"
+
+[written_by]
+other = "By"
+
+[tags]
+other = "Tags"
+
+[tldr]
+other = "TL;DR"
+
+[faq_title]
+other = "Frequently asked questions"
+
+[also_in]
+other = "Also available in"
+
+[back_to_blog]
+other = "Back to blog"
+
+[all_posts]
+other = "All posts"
+
+[subscribe_cta]
+other = "Want to bring this to your team? Check out AI Leverest Academy"
+
+[footer_rights]
+other = "All rights reserved."
+
+[page]
+other = "Page"
+
+[of]
+other = "of"

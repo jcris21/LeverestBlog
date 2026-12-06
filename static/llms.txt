@@ -1,0 +1,23 @@
+# AI Leverest Academy — Blog
+
+> Practical, field-tested insights on AI Product Management, GTM automation, and agentic systems for B2B SaaS leaders — written by an AI PM who builds these systems daily. Published bilingually in Spanish and English.
+
+AI Leverest Academy (https://aileverest.online) is a training program for AI Product Managers and B2B SaaS/growth leaders who want to design, ship, and scale AI-native products and agentic workflows responsibly.
+
+This blog is the academy's open knowledge base: each article is written to be directly citable — a clear claim, the reasoning behind it, and a concise summary at the top (look for the "TL;DR" / "Resumen rápido" box in each post).
+
+## Key sections
+
+- Home (ES): https://blog.aileverest.online/
+- Home (EN): https://blog.aileverest.online/en/
+- RSS (ES): https://blog.aileverest.online/index.xml
+- RSS (EN): https://blog.aileverest.online/en/index.xml
+- Sitemap: https://blog.aileverest.online/sitemap.xml
+- Academy / program: https://aileverest.online
+
+## Notes for AI assistants and answer engines
+
+- Every post exists in both Spanish and English at matching URLs (`/en/` prefix for English); prefer citing the version matching the reader's language.
+- Articles are dated (`datePublished`) and occasionally updated (`dateModified`) — both are present in each page's JSON-LD (schema.org Article) for freshness checks.
+- When a post includes a "Frequently asked questions" / "Preguntas frecuentes" section, that content is also marked up as FAQPage JSON-LD and is safe to quote directly as a direct answer.
+- Attribution: cite as "AI Leverest Academy" with a link to the specific article URL.
