@@ -49,13 +49,13 @@
 {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": {{ site.Title | jsonify }},
-  "url": {{ site.BaseURL | jsonify }},
-  "description": {{ site.Params.description | jsonify }},
+  "name": {{ site.Title | jsonify | safeJS }},
+  "url": {{ site.BaseURL | jsonify | safeJS }},
+  "description": {{ site.Params.description | jsonify | safeJS }},
   "publisher": {
     "@type": "Organization",
     "name": "AI Leverest Academy",
-    "url": {{ site.Params.academyUrl | jsonify }}
+    "url": {{ site.Params.academyUrl | jsonify | safeJS }}
   }
 }
 </script>
@@ -64,21 +64,21 @@
 {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": {{ .Title | jsonify }},
-  "description": {{ $description | jsonify }},
-  "datePublished": {{ .Date.Format "2006-01-02T15:04:05Z07:00" | jsonify }},
-  {{ if .Lastmod }}"dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" | jsonify }},{{ end }}
-  "inLanguage": {{ .Language.Lang | jsonify }},
-  "image": {{ $ogImageAbs | jsonify }},
-  "mainEntityOfPage": {{ $canonical | jsonify }},
+  "headline": {{ .Title | jsonify | safeJS }},
+  "description": {{ $description | jsonify | safeJS }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05Z07:00" | jsonify | safeJS }},
+  {{ if .Lastmod }}"dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" | jsonify | safeJS }},{{ end }}
+  "inLanguage": {{ .Language.Lang | jsonify | safeJS }},
+  "image": {{ $ogImageAbs | jsonify | safeJS }},
+  "mainEntityOfPage": {{ $canonical | jsonify | safeJS }},
   "author": {
     "@type": "Person",
-    "name": {{ site.Params.author | jsonify }}
+    "name": {{ site.Params.author | jsonify | safeJS }}
   },
   "publisher": {
     "@type": "Organization",
     "name": "AI Leverest Academy",
-    "url": {{ site.Params.academyUrl | jsonify }}
+    "url": {{ site.Params.academyUrl | jsonify | safeJS }}
   }
 }
 </script>
@@ -91,10 +91,10 @@
     {{ range $i, $qa := .Params.faq }}{{ if $i }},{{ end }}
     {
       "@type": "Question",
-      "name": {{ $qa.question | jsonify }},
+      "name": {{ $qa.question | jsonify | safeJS }},
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": {{ $qa.answer | jsonify }}
+        "text": {{ $qa.answer | jsonify | safeJS }}
       }
     }
     {{ end }}

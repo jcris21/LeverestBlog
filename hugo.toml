@@ -2,20 +2,12 @@ baseURL = "https://blog.aileverest.online/"
 title = "AI Leverest Academy — Blog"
 languageCode = "es"
 defaultContentLanguage = "es"
-defaultContentLanguageInSubdir = false
+defaultContentLanguageInSubdir = true
 enableRobotsTXT = true
 enableGitInfo = true
 rssLimit = 20
 summaryLength = 40
 paginate = 8
-
-[outputs]
-  home = ["HTML", "RSS"]
-  section = ["HTML", "RSS"]
-
-[sitemap]
-  changefreq = "weekly"
-  priority = 0.6
 
 [taxonomies]
   tag = "tags"
@@ -45,6 +37,7 @@ paginate = 8
     languageName = "Español"
     languageCode = "es"
     weight = 1
+    contentDir = "content/es"
     title = "AI Leverest Academy — Blog"
     [languages.es.params]
       description = "Insights prácticos de AI Product Management, automatización GTM y sistemas agénticos para líderes B2B SaaS."
@@ -53,6 +46,7 @@ paginate = 8
     languageName = "English"
     languageCode = "en"
     weight = 2
+    contentDir = "content/en"
     title = "AI Leverest Academy — Blog"
     [languages.en.params]
       description = "Practical insights on AI Product Management, GTM automation, and agentic systems for B2B SaaS leaders."
