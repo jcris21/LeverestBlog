@@ -36,3 +36,27 @@ other = "Page"
 
 [of]
 other = "of"
+
+[hero_title]
+other = "The AI Leverest blog"
+
+[hero_subtitle]
+other = "Practical AI Product Management and GTM automation guides — and the front door to our tools lab and the Academy."
+
+[visit_lab]
+other = "Explore the Lab"
+
+[lab_blurb]
+other = "AI tools and experiments we build in the open."
+
+[visit_academy]
+other = "Check out the Academy"
+
+[academy_blurb]
+other = "The full program to master AI Product Management."
+
+[post_cta_title]
+other = "Want to put this into practice?"
+
+[post_cta_text]
+other = "Try our tools in the Lab, or take the next step with the Academy."

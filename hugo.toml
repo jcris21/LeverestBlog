@@ -25,7 +25,8 @@ paginate = 8
   description = "Insights prácticos de AI Product Management, automatización GTM y sistemas agénticos para líderes B2B SaaS — en español e inglés."
   author = "Christian Cobian Garcia (Cris)"
   siteName = "AI Leverest Academy"
-  academyUrl = "https://aileverest.online"
+  academyUrl = "https://www.aileverest.online/"
+  labUrl = "https://lab.aileverest.online/"
   twitterHandle = ""
   linkedinUrl = ""
   ogImage = "/images/og-default.png"
@@ -41,6 +42,21 @@ paginate = 8
     title = "AI Leverest Academy — Blog"
     [languages.es.params]
       description = "Insights prácticos de AI Product Management, automatización GTM y sistemas agénticos para líderes B2B SaaS."
+    [[languages.es.menus.main]]
+      identifier = "home"
+      name = "Blog"
+      url = "/es/"
+      weight = 1
+    [[languages.es.menus.main]]
+      identifier = "lab"
+      name = "Laboratorio"
+      url = "https://lab.aileverest.online/"
+      weight = 2
+    [[languages.es.menus.main]]
+      identifier = "academy"
+      name = "Academia"
+      url = "https://www.aileverest.online/"
+      weight = 3
 
   [languages.en]
     languageName = "English"
@@ -50,15 +66,18 @@ paginate = 8
     title = "AI Leverest Academy — Blog"
     [languages.en.params]
       description = "Practical insights on AI Product Management, GTM automation, and agentic systems for B2B SaaS leaders."
-
-[menus]
-  [[menus.main]]
-    identifier = "home"
-    name = "Blog"
-    url = "/"
-    weight = 1
-  [[menus.main]]
-    identifier = "academy"
-    name = "AI Leverest Academy"
-    url = "https://aileverest.online"
-    weight = 2
+    [[languages.en.menus.main]]
+      identifier = "home"
+      name = "Blog"
+      url = "/en/"
+      weight = 1
+    [[languages.en.menus.main]]
+      identifier = "lab"
+      name = "Lab"
+      url = "https://lab.aileverest.online/"
+      weight = 2
+    [[languages.en.menus.main]]
+      identifier = "academy"
+      name = "Academy"
+      url = "https://www.aileverest.online/"
+      weight = 3

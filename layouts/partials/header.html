@@ -1,9 +1,9 @@
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="{{ relLangURL "/" }}">{{ site.Title }}</a>
+    <a class="brand" href="{{ relLangURL "/" }}">AI<span class="brand-accent">Leverest</span></a>
     <nav class="main-nav">
       {{ range site.Menus.main }}
-        <a href="{{ .URL }}">{{ .Name }}</a>
+        <a href="{{ .URL }}"{{ if strings.HasPrefix .URL "http" }} target="_blank" rel="noopener"{{ end }}>{{ .Name }}</a>
       {{ end }}
       <span class="lang-switch">
         {{ range .AllTranslations }}

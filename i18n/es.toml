@@ -36,3 +36,27 @@ other = "Página"
 
 [of]
 other = "de"
+
+[hero_title]
+other = "El blog de AI Leverest"
+
+[hero_subtitle]
+other = "Guías prácticas de AI Product Management y automatización GTM — y la puerta de entrada a nuestro laboratorio de herramientas y a la Academia."
+
+[visit_lab]
+other = "Explora el Laboratorio"
+
+[lab_blurb]
+other = "Herramientas y experimentos de IA que construimos en vivo."
+
+[visit_academy]
+other = "Conoce la Academia"
+
+[academy_blurb]
+other = "El programa completo para dominar AI Product Management."
+
+[post_cta_title]
+other = "¿Quieres llevar esto a la práctica?"
+
+[post_cta_text]
+other = "Prueba nuestras herramientas en el Laboratorio o da el siguiente paso con la Academia."

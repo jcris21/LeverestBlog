@@ -1,6 +1,26 @@
 {{ define "main" }}
-<h1>{{ if .IsHome }}{{ i18n "all_posts" }}{{ else }}{{ .Title }}{{ end }}</h1>
+
+{{ if .IsHome }}
+<section class="hero">
+  <h1>{{ i18n "hero_title" }}</h1>
+  <p class="hero-subtitle">{{ i18n "hero_subtitle" }}</p>
+  <div class="promo-cards">
+    <a class="promo-card" href="{{ site.Params.labUrl }}" target="_blank" rel="noopener">
+      <span class="promo-eyebrow">lab.aileverest.online</span>
+      <span class="promo-title">{{ i18n "visit_lab" }} &rarr;</span>
+      <span class="promo-blurb">{{ i18n "lab_blurb" }}</span>
+    </a>
+    <a class="promo-card promo-card-alt" href="{{ site.Params.academyUrl }}" target="_blank" rel="noopener">
+      <span class="promo-eyebrow">aileverest.online</span>
+      <span class="promo-title">{{ i18n "visit_academy" }} &rarr;</span>
+      <span class="promo-blurb">{{ i18n "academy_blurb" }}</span>
+    </a>
+  </div>
+</section>
+{{ else }}
+<h1>{{ .Title }}</h1>
 {{ with .Description }}<p class="section-intro">{{ . }}</p>{{ end }}
+{{ end }}
 
 <ul class="post-list">
   {{ range (.Paginate site.RegularPages).Pages }}
