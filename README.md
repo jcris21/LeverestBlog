@@ -63,3 +63,5 @@ hugo server -D   # servidor local con auto-reload en http://localhost:1313
 - **Hugo pineado a v0.168.0** en el workflow de Actions (`HUGO_VERSION`). Si lo subes de versión, probá primero local con `hugo server` antes de hacer push.
 - El multilenguaje usa `contentDir` **explícito** por idioma en `hugo.toml` (`content/es`, `content/en`). Esto es intencional: la convención implícita de Hugo causaba una colisión de páginas entre idiomas en pruebas locales. No lo quites.
 - Las traducciones se emparejan por **mismo path relativo** dentro de cada `content/<idioma>/`. Si el slug no coincide exactamente entre ES y EN, Hugo no los va a enlazar como traducciones (no vas a ver el selector de idioma en esa página).
+
+<!-- redeploy trigger: force fresh CDN purge after custom domain re-verification 2026-12-18T20:49:55Z -->
