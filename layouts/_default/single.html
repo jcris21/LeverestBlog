@@ -15,6 +15,11 @@
     {{ end }}
   </header>
 
+  {{ $cover := "" }}{{ with .Params.images }}{{ $cover = index . 0 }}{{ end }}
+  {{ if and $cover (not (hasSuffix $cover "og-default.png")) }}
+  <img class="post-cover" src="{{ $cover }}" width="1200" height="630" alt="" fetchpriority="high">
+  {{ end }}
+
   {{ with .Params.summary }}
   <div class="tldr-box">
     <strong>{{ i18n "tldr" }}:</strong> {{ . }}

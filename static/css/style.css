@@ -165,6 +165,10 @@ h3 { font-size: 1.15rem; font-weight: 600; }
 /* ---------- Post content ---------- */
 .post-content p { margin: 1rem 0; }
 .post-content img { max-width: 100%; border-radius: 10px; }
+/* Portada del post (single) y miniatura en el listado: solo si el post trae su propia imagen */
+.post-cover, .post-list-cover img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.post-cover { margin: 0 0 1.5rem; }
+.post-list-cover { display: block; margin: 0 0 0.9rem; }
 .post-content blockquote {
   border-left: 3px solid var(--al-line);
   margin: 1rem 0;
