@@ -25,6 +25,10 @@
 <ul class="post-list">
   {{ range (.Paginate site.RegularPages).Pages }}
   <li class="post-list-item">
+    {{ $cover := "" }}{{ with .Params.images }}{{ $cover = index . 0 }}{{ end }}
+    {{ if and $cover (not (hasSuffix $cover "og-default.png")) }}
+    <a class="post-list-cover" href="{{ .Permalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $cover }}" width="1200" height="630" alt="" loading="lazy"></a>
+    {{ end }}
     <a href="{{ .Permalink }}"><h2>{{ .Title }}</h2></a>
     <p class="post-meta">{{ .Date.Format "2 January 2006" }}</p>
     <p>{{ .Params.summary | default .Summary }}</p>
